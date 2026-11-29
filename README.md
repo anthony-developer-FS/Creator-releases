@@ -12,7 +12,7 @@ Chat with Claude Code, Codex or OpenCode using your own account, show them pictu
 
 ### Keep your projects in one place
 - Every project is a folder on your computer, in **Documents › Creator Projects** unless you choose somewhere else. Its chats, files and images all live inside, so you can back it up, move it or share it like any other folder.
-- The home screen shows your latest projects as cards, with a picture and a short description.
+- The home screen shows your latest projects as cards, with a picture, a short description and tags for the kinds of files inside, such as web pages, images or 3D models.
 - The **Projects** tab lists every project, with search.
 
 ### Work with AI agents you already use
@@ -30,6 +30,9 @@ Chat with Claude Code, Codex or OpenCode using your own account, show them pictu
   - **Images** zoom and pan.
   - **Documents** and PDFs scroll.
   - **Video and sound** play.
+  - **3D models** can be turned, zoomed and moved around, with spin, wireframe and a floor grid.
+- Cards for 3D models show a picture of the model itself.
+- Apps that need starting, like a game with its own small server, get a **Run app** button that starts them right in the preview. This needs Node.js.
 - Previews run in a locked-down space that can only see that project's files.
 
 ### Make images
